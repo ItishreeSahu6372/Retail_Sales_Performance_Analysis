@@ -108,8 +108,8 @@ Retail-Sales-Performance-Dashboard/
 ---
 
 ## 📷 Dashboard Preview
+<img width="1900" height="904" alt="Dashboard" src="https://github.com/ItishreeSahu6372/Retail_Sales_Performance_Analysis/blob/main/Retail%20sales%20performance%20analysis/Dashboard%20Screenshot.png" />
 
-![Dashboard Preview](Dashboard Screenshot.png)
 
 
 
