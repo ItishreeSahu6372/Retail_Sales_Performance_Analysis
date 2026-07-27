@@ -1,4 +1,4 @@
-# 🛍️ Retail Sales Performance Dashboard
+# 🛍️ Retail Sales Performance Analysis
 
 An interactive Excel dashboard built to analyze retail sales performance and provide actionable business insights through dynamic visualizations and filters. The dashboard helps stakeholders monitor sales trends, customer behavior, regional performance, and order distribution for better decision-making.
 
@@ -109,45 +109,7 @@ Retail-Sales-Performance-Dashboard/
 
 ## 📷 Dashboard Preview
 
-![Dashboard Preview](Dashboard%20Screenshot.png)
+![Dashboard Preview](Dashboard Screenshot.png)
 
----
 
-## 📚 Skills Demonstrated
 
-- Data Cleaning
-- Data Analysis
-- Data Visualization
-- Dashboard Development
-- Business Intelligence
-- KPI Reporting
-- Interactive Reporting
-- Business Insight Generation
-
----
-
-## 📈 Business Value
-
-This dashboard enables decision-makers to:
-
-- Track business performance efficiently.
-- Monitor customer purchasing behavior.
-- Identify high-performing regions.
-- Evaluate sales channels.
-- Support data-driven marketing and sales strategies.
-
----
-
-## 👤 Author
-
-**Micky**
-
-B.Tech Computer Science & Engineering
-
-Aspiring Data Analyst
-
----
-
-## ⭐ Show Your Support
-
-If you found this project helpful, consider giving this repository a **⭐ Star**.
